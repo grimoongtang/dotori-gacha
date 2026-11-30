@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { page } from '$app/state';
+
 	type Product = { name: string; category: string; price: string; image: string; alt: string; badge?: string };
 
 	const products: Product[] = [
@@ -14,6 +16,12 @@
 <svelte:head>
 	<title>전체 상품 · 도토리 가챠</title>
 	<meta name="description" content="도토리 가챠의 입고 상품을 확인해 보세요." />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="전체 상품 · 도토리 가챠" />
+	<meta property="og:description" content="도토리 가챠의 입고 상품을 확인해 보세요." />
+	<meta property="og:image" content={`${page.url.origin}/images/figma/dotori-logo.svg`} />
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:image" content={`${page.url.origin}/images/figma/dotori-logo.svg`} />
 </svelte:head>
 
 <header class="site-header">
