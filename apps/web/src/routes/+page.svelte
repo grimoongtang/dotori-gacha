@@ -54,9 +54,12 @@
 	<meta property="og:type" content="website" />
 	<meta property="og:title" content="도토리 가챠 · 수원 행궁동 가챠샵" />
 	<meta property="og:description" content="도토리 가챠의 새로운 소식과 매장 위치, 입고 상품을 확인해 보세요." />
-	<meta property="og:image" content={`${page.url.origin}/images/dotori-gacha-og.png`} />
+	<meta property="og:image" content={`${page.url.origin}/images/dotori-logo-og.png`} />
+	<meta property="og:image:type" content="image/png" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:image" content={`${page.url.origin}/images/dotori-gacha-og.png`} />
+	<meta name="twitter:image" content={`${page.url.origin}/images/dotori-logo-og.png`} />
 </svelte:head>
 
 <header class="site-header">
