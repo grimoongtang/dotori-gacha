@@ -1,1 +1,1 @@
-# dotori-gacha
+# dotori-gacha.
